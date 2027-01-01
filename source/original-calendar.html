@@ -71,12 +71,14 @@ const key="daily-learning-journal-rebuilt-v1", $=id=>document.getElementById(id)
 const iso=(y,m,d)=>[y,String(m+1).padStart(2,"0"),String(d).padStart(2,"0")].join("-");
 const today=()=>new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 const remoteIndex=new Map(),pending=new Map(),loaded=new Map(),syncError=new Set();
+const authoritativePhotoIds=new Set();
+function applyEdition(d,k,data){const ids=new Set(Object.keys(data.photos||{}));for(const report of [reports[d]?.[k],data.report])for(const section of report?.sections||[])for(const item of section.items||[])for(const id of [item.id,...(item.extra||[])])if(id)ids.add(id);for(const id of ids){delete photoData[id];authoritativePhotoIds.add(id)}(reports[d]??={})[k]=data.report;Object.assign(photoData,data.photos||{});}
 let syncing=false,archiveFailed=false;
 function hasEdition(date,k){return !!reports[date]?.[k]||remoteIndex.has(date+"|"+k)}
 function updateSyncStatus(){if(!location.protocol.startsWith("http"))return;$("status").textContent=t(archiveFailed?T("暫時無法連線；顯示已載入版本。","Archive temporarily unavailable; showing loaded editions.","接続できません。読み込み済みの版を表示しています。"):syncing?T("正在同步報刊…","Syncing editions…","同期中…"):T("已連線至公開報刊紀錄庫","Connected to public edition archive","公開記録庫に接続済み"))}
 async function loadSelected(){let d=selected,k=kind,key=d+"|"+k,ver=remoteIndex.get(key);if(!ver||loaded.get(key)===ver||pending.has(key))return;
  syncError.delete(key);pending.set(key,true);renderReport();
- try{let res=await fetch("/api/edition?date="+encodeURIComponent(d)+"&kind="+encodeURIComponent(k),{cache:"no-store"});if(!res.ok)throw Error("Unavailable");let data=await res.json();if(!data.report?.sections)throw Error("Invalid edition");(reports[d]??={})[k]=data.report;Object.assign(photoData,data.photos||{});loaded.set(key,ver)}
+ try{let res=await fetch("/api/edition?date="+encodeURIComponent(d)+"&kind="+encodeURIComponent(k),{cache:"no-store"});if(!res.ok)throw Error("Unavailable");let data=await res.json();if(!data.report?.sections)throw Error("Invalid edition");applyEdition(d,k,data);loaded.set(key,ver)}
  catch{syncError.add(key)}finally{pending.delete(key);if(selected===d&&kind===k)renderReport()}
 }
 async function refreshIndex(){if(!location.protocol.startsWith("http")||syncing)return;syncing=true;updateSyncStatus();try{let res=await fetch("/api/editions",{cache:"no-store"});if(!res.ok)throw Error("Unavailable");let data=await res.json();for(let x of data.editions||[])remoteIndex.set(x.date+"|"+x.kind,x.updated_at);archiveFailed=false;renderCalendar();await loadSelected()}catch{archiveFailed=true}finally{syncing=false;updateSyncStatus()}}
