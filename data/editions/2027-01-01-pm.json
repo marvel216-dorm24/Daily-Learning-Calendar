@@ -63,14 +63,18 @@
               {
                 "label": "Times Square NYC｜歷史",
                 "url": "https://timessquarenyc.org/nye/nye-history-times-square-ball?os=vbkandref%3Dapp"
+              },
+              {
+                "label": "Al Jazeera｜2027全球跨年照片專題（含紐約）",
+                "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition"
               }
             ],
             "chart": null,
             "extra": [],
             "photoNote": [
-              "本次活動的紀實影像可於下方當日報導查看，尚無法確認可公開重用及長期存檔的場景照片授權，故不嵌入。",
-              "This year's documentary coverage is available through the links below; permission to reuse and archive suitable scene photographs has not been confirmed.",
-              "今年の現地報道は下記リンクで閲覧できます。会場写真の再利用・長期保存の許諾が確認できないため、掲載していません。"
+              "時代廣場今年現場紀實照片可由下方當日照片報導欣賞；尚未確認公開轉載授權，故不嵌入。",
+              "View this year's Times Square photographs in the linked coverage; public reuse rights remain unconfirmed, so photos are not embedded.",
+              "今年のタイムズスクエアの現地写真は下記の報道リンクで閲覧できます。転載許諾は未確認です。"
             ]
           },
           {
@@ -110,14 +114,26 @@
               {
                 "label": "AP｜全球迎新現場",
                 "url": "https://apnews.com/article/8c0870b9549ec039b8c807495641ce02"
+              },
+              {
+                "label": "Riotur / Flickr｜2027科帕卡巴納煙火原照（Fábio Motta）",
+                "url": "https://www.flickr.com/photos/riotur/55737944449/"
+              },
+              {
+                "label": "Riotur｜官方媒體素材編輯用途與署名規範",
+                "url": "https://www.riotur.rio/imprensa"
+              },
+              {
+                "label": "Riotur｜2027年煙火官方完整圖輯",
+                "url": "https://www.flickr.com/photos/riotur/albums/72177720337823989/"
               }
             ],
             "chart": null,
             "extra": [],
             "photoNote": [
-              "本次活動的紀實影像可於下方當日報導查看，尚無法確認可公開重用及長期存檔的場景照片授權，故不嵌入。",
-              "This year's documentary coverage is available through the links below; permission to reuse and archive suitable scene photographs has not been confirmed.",
-              "今年の現地報道は下記リンクで閲覧できます。会場写真の再利用・長期保存の許諾が確認できないため、掲載していません。"
+              "2027科帕卡巴納海灘跨年煙火現場攝影；Riotur官方媒體圖庫明示可供編輯報導使用，須標示攝影者。本圖保留原貌。",
+              "Actual New Year 2027 fireworks at Copacabana Beach. Riotur's official media bank permits editorial use with mandatory credit. The image is unaltered.",
+              "2027年コパカバーナ海岸の新年花火の実景。Riotur公式メディアバンクは撮影者の明記を条件に編集用途での使用を許可しています。"
             ]
           },
           {
@@ -1114,7 +1130,20 @@
       "local": "assets/photos/20270101-pm-world3.jpg",
       "archived": true,
       "localVariant": "Unmodified 1024×576 display-size source image; photographer watermark retained"
+    },
+    "20270101-pm-world2": {
+      "url": "https://live.staticflickr.com/65535/55737944449_69ca84ebb2_b.jpg",
+      "source": "https://www.flickr.com/photos/riotur/55737944449/",
+      "credit": "Fábio Motta | Prefeitura Rio / Riotur.Rio",
+      "license": "Riotur official media bank: editorial use with mandatory photographer/institution credit; https://www.riotur.rio/imprensa; Flickr profile https://www.flickr.com/people/riotur/",
+      "caption": [
+        "2027年元旦，巴西里約科帕卡巴納海灘海上煙火與慶祝場域，攝影：Fábio Motta／里約市政府（Riotur）。",
+        "New Year 2027 fireworks over Copacabana Beach, Rio de Janeiro. Photograph: Fábio Motta | Prefeitura Rio / Riotur.",
+        "2027年元旦、リオデジャネイロのコパカバーナ海岸に打ち上がる花火。撮影：Fábio Motta | Prefeitura Rio / Riotur。"
+      ],
+      "local": "https://live.staticflickr.com/65535/55737944449_69ca84ebb2_b.jpg",
+      "archived": false
     }
   },
-  "updated_at": "2027-01-01T15:32:40.773Z"
+  "updated_at": "2027-01-01T15:46:33.134Z"
 }
