@@ -1,0 +1,6 @@
+# Local files and credentials
+__pycache__/
+.env
+.env.*
+*.zip
+.DS_Store

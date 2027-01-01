@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "edition_count": 20,
+  "article_count": 206,
+  "photo_records": 209,
+  "local_photos": 144,
+  "external_photos": 63,
+  "link_only": 2,
+  "archives": {
+    "2026-12-22-pm.json": "d87ee7357d5c85aa3396f7a19ed22f499f073cadbf32b3fa03388e8375e8b876",
+    "2026-12-23-am.json": "cd53cf7f649fe770412483011f87b04e5a5ca250383b1598070070d7ab759a30",
+    "2026-12-23-pm.json": "ad85d2b2db01c60a151b5871bd23e4dea2dfcbd797d180de726a2a7497d81f9a",
+    "2026-12-24-am.json": "faefd96ac1aeeec80454eaf088cd385b0f813a06e90e68c54cedb0c99576a1da",
+    "2026-12-24-pm.json": "4e635802231bc397403d83d0f34c6cf8f7a17bd2438f526ff95d75ad4cc10760",
+    "2026-12-25-am.json": "04213840bc3f96cd848cddcd8936ee902f6768e1637ca681521f1b16e6fae137",
+    "2026-12-25-pm.json": "e10658c79271c6e9b56f3848ff169eaf5d550b75f2044df306857b27e0d31002",
+    "2026-12-26-am.json": "4e6a2980a0a91f485913f4100e655b49f0bece4aec14b397d5a1db7ad6109675",
+    "2026-12-26-pm.json": "7effb077c34c6649b4b2022caf7c261216b57a3e309374406c5d75dfc36f6b24",
+    "2026-12-27-am.json": "d83962decc7976b3d5b9d4e3a51e9363202d337610814aaf4b3bd647a77ed9cc",
+    "2026-12-27-pm.json": "a65ef91b3b3bb476e0d66d7269412ba0c03f57d9bc8c389105965df8b6f201e4",
+    "2026-12-28-am.json": "a718851f6c4cf93b8fe26c0095e048ccdbaeb7fa346718c628fc49fcbc75ac6c",
+    "2026-12-28-pm.json": "9a1da3e7993a67ba47761f6662e655095472c46320505e3895a06bac51bbcedc",
+    "2026-12-29-am.json": "80d486122b3ef0525b961f2a0566f55e7769ed5d2d065496afadf6b07477c3ca",
+    "2026-12-29-pm.json": "caa0e018f94755e90a6189b7c5777800129dd83c2835bf5d454c176d2341a0d6",
+    "2026-12-30-am.json": "73b1877ad1c8c3ae38906144b194d25b4d81080bb736f56fda4bb11879eb9df4",
+    "2026-12-30-pm.json": "80f742eb59d20b6c4d40cd8563a6782e81e473d897a22f27b9b63934d453c540",
+    "2026-12-31-am.json": "0dd7fad9683926a6b8bf70c00ebcafd058abfda1b6a4d8e5a60b34cd322bf86a",
+    "2026-12-31-pm.json": "d1f71a35fdc693e542c1881446e4a9cf96bbcd098ee0e953611affb2fe778742",
+    "2027-01-01-am.json": "a4335831d38ab8f0c38ad9fad4c7d58a512ae29a36fbdfbd8df7e0e9c0eeb2fc"
+  },
+  "photo_copy_errors": {
+    "source link only: independent reuse of museum photograph not confirmed": 1,
+    "HTTP Error 429: Too Many Requests": 63,
+    "source link only: reuse not confirmed for independent copy": 1
+  },
+  "note": "Original source content and metadata preserved; external images are not independent local copies."
+}
