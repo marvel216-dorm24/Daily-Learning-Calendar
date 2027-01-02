@@ -1167,5 +1167,50 @@
     "external": true,
     "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/191811/1724867/main-image",
     "license": "Public domain — The Metropolitan Museum of Art Open Access"
+  },
+  "2027-01-02-pm-20270102-pm-world4": {
+    "external": true,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Austrian_Parliament_Building_-_1.jpg",
+    "license": "CC BY 4.0"
+  },
+  "2027-01-02-pm-20270102-pm-history1": {
+    "external": true,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Alhambra_Granada_panorama.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "2027-01-02-pm-20270102-pm-history2": {
+    "external": true,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Chicago_Sanitary_and_Ship_Canal_at_Willow_Springs%2C_Illinois_%281904%29.jpg",
+    "license": "Public domain — 1904 U.S. publication; Internet Archive reports no known copyright restrictions"
+  },
+  "2027-01-02-pm-20270102-pm-history3": {
+    "external": true,
+    "source_url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA05571.jpg",
+    "license": "NASA image / JPL Image Use Policy — https://www.jpl.nasa.gov/jpl-image-use-policy/"
+  },
+  "2027-01-02-pm-20270102-pm-knowledge1": {
+    "external": true,
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Thin_Film_Interference_Soap_Bubble.jpg/330px-Thin_Film_Interference_Soap_Bubble.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "2027-01-02-pm-20270102-pm-knowledge2": {
+    "external": true,
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Tree_rings.jpg/960px-Tree_rings.jpg",
+    "license": "CC BY-SA 2.5"
+  },
+  "2027-01-02-pm-20270102-pm-knowledge3": {
+    "external": true,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Global_Positioning_System_satellite.jpg",
+    "license": "Public domain — released by photographer"
+  },
+  "2027-01-02-pm-20270102-pm-knowledge4": {
+    "external": true,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Shelves_of_flavoring_at_a_Wellcome_supermarket_in_Taipei_20061221.jpg",
+    "license": "CC BY 2.0"
+  },
+  "2027-01-02-pm-20270102-pm-knowledge5": {
+    "external": true,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Golden_Gate_Bridge_in_fog.jpg",
+    "license": "Public domain — released by photographer"
   }
 }
