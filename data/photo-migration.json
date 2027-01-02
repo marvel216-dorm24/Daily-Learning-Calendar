@@ -1127,5 +1127,45 @@
     "source_url": "https://live.staticflickr.com/65535/55737944449_69ca84ebb2_b.jpg",
     "license": "Riotur official media bank: editorial use with mandatory photographer/institution credit; https://www.riotur.rio/imprensa; Flickr profile https://www.flickr.com/people/riotur/",
     "method": "verified external image; no local copy"
+  },
+  "2027-01-02-am-20270102-am-world1": {
+    "external": true,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Cleanroom1.jpg",
+    "license": "CC BY-SA 2.0 DE — https://creativecommons.org/licenses/by-sa/2.0/de/"
+  },
+  "2027-01-02-am-20270102-am-world2": {
+    "external": true,
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Humanitarian_Aid_at_the_Zikim_Crossing_%289417300%29.jpg/960px-Humanitarian_Aid_at_the_Zikim_Crossing_%289417300%29.jpg",
+    "license": "Public domain — U.S. federal government work"
+  },
+  "2027-01-02-am-20270102-am-world3": {
+    "external": true,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Pyl%C3%B4nes_%C3%A9lectriques_6107.jpg",
+    "license": "Public domain"
+  },
+  "2027-01-02-am-20270102-am-world5": {
+    "external": true,
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Wien_-_Musikverein%2C_gro%C3%9Fer_Saal.JPG/960px-Wien_-_Musikverein%2C_gro%C3%9Fer_Saal.JPG",
+    "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "2027-01-02-am-20270102-am-taiwan1": {
+    "external": true,
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Daan_Park_20210817.jpg/960px-Daan_Park_20210817.jpg",
+    "license": "臺北旅遊網政府網站資料開放宣告（註明出處）"
+  },
+  "2027-01-02-am-20270102-am-taiwan2": {
+    "external": true,
+    "source_url": "https://enews.moenv.gov.tw/img/moenv-news/4bfuflhf.3wg.jpg",
+    "license": "環境部網站資料開放宣告 CC BY 4.0（https://www.moenv.gov.tw/announcement/publicdeclare/913.html）"
+  },
+  "2027-01-02-am-20270102-am-taiwan3": {
+    "external": true,
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2022_Jiaoxi_Section_Freeway_5_%28Taiwan%29.jpg/960px-2022_Jiaoxi_Section_Freeway_5_%28Taiwan%29.jpg",
+    "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "2027-01-02-am-20270102-am-art1": {
+    "external": true,
+    "source_url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/191811/1724867/main-image",
+    "license": "Public domain — The Metropolitan Museum of Art Open Access"
   }
 }
